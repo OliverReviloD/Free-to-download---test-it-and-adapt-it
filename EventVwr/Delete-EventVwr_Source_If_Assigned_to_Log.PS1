@@ -1,3 +1,6 @@
+# $Script:EventVwrSourceName     = "BIOSDetection" # "BIOSRemediation"
+# $Script:EventVwrLogName        = "Dell"
+
 # ----------------------------------------------------------
 function Delete-EventVwr_Source_If_Assigned_to_Log {
     param ( [string]$SourceName = 'Custom_Source_Name', [string]$LogName = 'Application'    )
