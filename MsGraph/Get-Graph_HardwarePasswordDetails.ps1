@@ -1,5 +1,6 @@
 # 2026-12-18
-
+#       Query Intune stored BIOS password via MS-Graph
+#
 <#
     Function Return 
 
