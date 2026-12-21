@@ -14,36 +14,36 @@
 <#
         if config "deviceManagement/hardwareConfigurations ID" is given
         
-        Query MSGraph - Id -eq '1f5f3328-f3bc-4983-818d-916000b63397' - 'https://graph.microsoft.com/beta/deviceManagement/hardwareConfigurations/{1f5f3328-f3bc-4983-818d-916000b63397}?$expand=assignments'
+        Query MSGraph - Id -eq '1f5f3328-f3bc-4983-818d-916000b63397' - 'https://graph.microsoft.com/beta/deviceManagement/hardwareConfigurations/{xxxxxxxx-f3bc-4983-818d-916000b63397}?$expand=assignments'
 
                 @odata.context              : https://graph.microsoft.com/beta/$metadata#deviceManagement/hardwareConfigurations(assignments())/$entity
-                id                          : 1f5f3328-f3bc-4983-818d-916000b63397
+                id                          : xxxxxxxx-f3bc-4983-818d-916000b63397
                 version                     : 4
                 displayName                 : cctk - WlanAutoSense-Disabled
                 description                 : 
                 createdDateTime             : 10.01.2025 14:16:36
                 lastModifiedDateTime        : 11.11.2025 13:28:29
                 fileName                    : WlanAutoSense-Disabled.cctk
-                configurationFileContent    : W2NjdGtdDQpXYWxuQXV0b1NlbnNlPURpc2FibGVkDQo=
+                configurationFileContent    : xxxxxxxxWxuQXV0b1NlbnNlPURpc2FibGVkDQo=
                 hardwareConfigurationFormat : dell
                 roleScopeTagIds             : {0}
                 perDevicePasswordDisabled   : True
-                assignments@odata.context   : https://graph.microsoft.com/beta/$metadata#deviceManagement/hardwareConfigurations('1f5f3328-f3bc-4983-818d-916000b63397')/assignments
-                assignments                 : {@{id=1f5f3328-f3bc-4983-818d-916000b63397:3659b1f7-28c6-4186-8644-58e253f80e3a; target=}, @{id=1f5f3328-f3bc-4983-818d-916000b63397:e3c876de-055b-4c75-89f9-8a0b9cd0b1db; target=}, @{id=1f5f3328-f3bc-4983-818d-916000b63397:a833332b-8a70-4837-a849-d331c83f6e01; target=}}
+                assignments@odata.context   : https://graph.microsoft.com/beta/$metadata#deviceManagement/hardwareConfigurations('xxxxxxxx-f3bc-4983-818d-916000b63397')/assignments
+                assignments                 : {@{id=xxxxxxxx-f3bc-4983-818d-916000b63397:xxxxxxxx-28c6-4186-8644-58e253f80e3a; target=}, @{id=xxxxxxxx-f3bc-4983-818d-916000b63397:xxxxxxxx-055b-4c75-89f9-8a0b9cd0b1db; target=}, @{id=xxxxxxxx-f3bc-4983-818d-916000b63397:xxxxxxxx-8a70-4837-a849-d331c83f6e01; target=}}
 
         Decoding CCTK- / INI-file
         
                 [cctk]
                 WalnAutoSense=Disabled
 
-        Query MSGraph - DisplayName -eq 'cctk - WlanAutoSense-Disabled' - deviceRunStates - 'https://graph.microsoft.com/beta/deviceManagement/hardwareConfigurations/1f5f3328-f3bc-4983-818d-916000b63397/deviceRunStates'
+        Query MSGraph - DisplayName -eq 'cctk - WlanAutoSense-Disabled' - deviceRunStates - 'https://graph.microsoft.com/beta/deviceManagement/hardwareConfigurations/xxxxxxxx-f3bc-4983-818d-916000b63397/deviceRunStates'
         
                 deviceName lastStateUpdateDateTime configurationState configurationOutput configurationError           upn                            userId                              
                 ---------- ----------------------- ------------------ ------------------- ------------------           ---                            ------                              
-                LAT5420-MK 13.05.2026 08:44:12     fail                                   OEM agent was not installed. JaneDoe@8rmvqq.onmicrosoft.com 443f8b2c-6211-4989-9ba7-aec336af60dc
+                LAT5420-MK 13.05.2026 08:44:12     fail                                   OEM agent was not installed. JaneDoe@xxxxxxxx.onmicrosoft.com xxxxxxxx-6211-4989-9ba7-aec336af60dc
                 P5480      17.12.2026 08:23:42     fail                                   OEM agent was not installed. System account                 00000000-0000-0000-0000-000000000000
 
-        Query MSGraph - DisplayName -eq 'cctk - WlanAutoSense-Disabled' - summary - 'https://graph.microsoft.com/beta/deviceManagement/hardwareConfigurations/1f5f3328-f3bc-4983-818d-916000b63397/runSummary'
+        Query MSGraph - DisplayName -eq 'cctk - WlanAutoSense-Disabled' - summary - 'https://graph.microsoft.com/beta/deviceManagement/hardwareConfigurations/xxxxxxxx-f3bc-4983-818d-916000b63397/runSummary'
 
                 lastRunDateTime     successfulUserCount failedUserCount pendingUserCount errorUserCount notApplicableUserCount unknownUserCount
                 ---------------     ------------------- --------------- ---------------- -------------- ---------------------- ----------------
@@ -56,26 +56,26 @@
 
         Query MSGraph - query all existing INTUNE groups - 'https://graph.microsoft.com/v1.0/groups'
 
-        Query MSGraph - query HwConf-ID='1f5f3328-f3bc-4983-818d-916000b63397' - assignments -  Groups
+        Query MSGraph - query HwConf-ID='xxxxxxxx-f3bc-4983-818d-916000b63397' - assignments -  Groups
 
         ===============================================
-        Query MSGraph - Group 'HW-All DELL Latitude 5420' - 'https://graph.microsoft.com/v1.0/groups/{3659b1f7-28c6-4186-8644-58e253f80e3a}/members'
+        Query MSGraph - Group 'HW-All DELL Latitude 5420' - 'https://graph.microsoft.com/v1.0/groups/{xxxxxxxx-28c6-4186-8644-58e253f80e3a}/members'
                 .... device 'LAT5420-MK' will get added to '$ArrAssignedDevices'
 
         ===============================================
-        Query MSGraph - Group 'HW-All DELL Precision 5480' - 'https://graph.microsoft.com/v1.0/groups/{e3c876de-055b-4c75-89f9-8a0b9cd0b1db}/members'
+        Query MSGraph - Group 'HW-All DELL Precision 5480' - 'https://graph.microsoft.com/v1.0/groups/{xxxxxxxx-055b-4c75-89f9-8a0b9cd0b1db}/members'
                 .... device 'P5480' will get added to '$ArrAssignedDevices'
 
         ===============================================
-        Query MSGraph - Group 'HW-All DELL Precision 5560' - 'https://graph.microsoft.com/v1.0/groups/{a833332b-8a70-4837-a849-d331c83f6e01}/members'
+        Query MSGraph - Group 'HW-All DELL Precision 5560' - 'https://graph.microsoft.com/v1.0/groups/{xxxxxxxx-8a70-4837-a849-d331c83f6e01}/members'
                 .... group is empty ...
 
         List of all assigned devices
 
                 id                                   deviceId                             displayName manufacturer model         
                 --                                   --------                             ----------- ------------ -----         
-                18d0229e-4563-4693-95d6-b4977eecdbc7 9d81b6a5-db1a-4a29-9386-86a6d32cae4d LAT5420-MK  Dell Inc.    Latitude 5420 
-                d8183e6e-b9ba-46d8-8e49-2edd9f072ef3 b7969a89-3b0d-42f4-a8d9-873dcb6d9c18 P5480       Dell Inc.    Precision 5480
+                xxxxxxxx-4563-4693-95d6-b4977eecdbc7 xxxxxxxx-db1a-4a29-9386-86a6d32cae4d LAT5420-MK  Dell Inc.    Latitude 5420 
+                xxxxxxxx-b9ba-46d8-8e49-2edd9f072ef3 xxxxxxxx-3b0d-42f4-a8d9-873dcb6d9c18 P5480       Dell Inc.    Precision 5480
 
 #>
 
@@ -118,7 +118,7 @@ function Get-Graph_HardwareConfigurations_BiosSettings
 
             Intune-GUI: displayName 'cctk - WlanAutoSense-Disabled'
 
-            id                          : 1f5f3328-f3bc-4983-818d-916000b63397
+            id                          : xxxxxxxx-f3bc-4983-818d-916000b63397
             version                     : 4
             displayName                 : cctk - WlanAutoSense-Disabled
             description                 : 
