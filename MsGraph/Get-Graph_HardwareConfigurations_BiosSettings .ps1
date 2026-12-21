@@ -14,7 +14,7 @@
 <#
         if config "deviceManagement/hardwareConfigurations ID" is given
         
-        Query MSGraph - Id -eq '1f5f3328-f3bc-4983-818d-916000b63397' - 'https://graph.microsoft.com/beta/deviceManagement/hardwareConfigurations/{xxxxxxxx-f3bc-4983-818d-916000b63397}?$expand=assignments'
+        Query MSGraph - Id -eq 'xxxxxxxx-f3bc-4983-818d-916000b63397' - 'https://graph.microsoft.com/beta/deviceManagement/hardwareConfigurations/{xxxxxxxx-f3bc-4983-818d-916000b63397}?$expand=assignments'
 
                 @odata.context              : https://graph.microsoft.com/beta/$metadata#deviceManagement/hardwareConfigurations(assignments())/$entity
                 id                          : xxxxxxxx-f3bc-4983-818d-916000b63397
